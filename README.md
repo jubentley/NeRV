@@ -13,7 +13,7 @@ NeRV performs this by querying github for the latest Release of .Net Core and co
     Youtube - Justin Bentley BSE - Setup Automatic Updates for .Net Core Runtimes on Windows Server
 </a><br/><br/>
 
-- I had two options regarding the case that the specific version of .Net Core was not installed. Change the publish type to WinExe and extern Kernel32 which would provide a dialog if the version was not installed though this would start to degrade the option to be cross-platform. Therefore, if this application is run on a system that the specific .Net Core runtime is not installed on it will crash and you will recieve this Event.<br/><img src="WinServerEventViewerNetCoreVerNotInstalled.png" alt="Missing .NET runtime error" width="50%">
+- I had two options regarding the case that the specific version of .Net Core was not installed. Change the publish type to WinExe and extern Kernel32 which would provide a dialog if the version was not installed though this would start to degrade the option to be cross-platform. Therefore, if this application is run on a system that the specific .Net Core runtime is not installed on it will crash and you will recieve this Event.<br/><img src="WinServerEventViewerNetCoreVerNotInstalled.png" alt="Missing .NET runtime error">
 
 ## Testing with xUnit.
 ![og-image](test-shot.png)
