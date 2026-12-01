@@ -15,7 +15,7 @@ NeRV performs this by querying github for the latest Release of .Net Core and co
 
 - I had two options regarding the case that the specific version of .Net Core was not installed. Change the publish type to WinExe and extern Kernel32 which would provide a dialog if the version was not installed though this would start to degrade the option to be cross-platform. Therefore, if this application is run on a system that the specific .Net Core runtime is not installed on it will crash and you will recieve this Event (on a Windows machine).<br/><img src="WinServerEventViewerNetCoreVerNotInstalled.png" alt="Missing .NET runtime error"><br/>
 
-- You can find the .Net Core Runtimes here: <a href="https://dotnet.microsoft.com/en-us/download/dotnet">https://dotnet.microsoft.com/en-us/download/dotnet</a>.
+- You can find the .Net Core Runtimes here: <a href="https://dotnet.microsoft.com/en-us/download/dotnet">https://dotnet.microsoft.com/en-us/download/dotnet</a> (if your hosting sites you want the Hosting Bundle).
 
 
 
