@@ -1,4 +1,4 @@
-# NeRV
+# NeRV <img src="NeRV/NeRV3.ico" width="25" height="25" alt="">
 [Windows] Utility to check if System .Net Core Runtimes are up-to-date (C#, .NET, xUnit) 
 
 Running NeRV will tell you if you have the latest .Net runtimes installed and which versions they are. 
