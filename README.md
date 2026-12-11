@@ -6,7 +6,7 @@ Running NeRV will tell you if you have the latest .Net runtimes installed and wh
 NeRV performs this by querying github for the latest Release of .Net Core and comparing that version number to the environment that this program runs in. In releases there are versions that query different editions of .Net Core.
 
 ![og-image](NeRV8.png)
-
+![og-image](NeRV10.png)
 ## Notice
 - If you are using this program on Windows Server to see if there is a new version to manually update, see this video:<br/>
 <t/><a href="https://www.youtube.com/watch?v=UcACNMGSByc">
