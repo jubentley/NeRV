@@ -46,8 +46,8 @@ namespace NeRV
 
             Console.Clear();
 
-            Console.WriteLine($"NeRV (.Net Runtime Version) v1.2 {
-                (Environment.Is64BitProcess ? "x64" : "x86")} Justin Bentley 2025\n");
+            Console.WriteLine($"NeRV (.Net Runtime Version) v1.3 {
+                (Environment.Is64BitProcess ? "x64" : "x86")} Justin Bentley 2025-{DateTime.Now:yy}\n");
 
             Console.WriteLine($"""
              ~~ Latest GitHub Release ~~
